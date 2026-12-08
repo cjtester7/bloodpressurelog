@@ -1,0 +1,16 @@
+# Blood Pressure Log — v10
+# Static site, no build step. Supabase is called directly from the browser.
+
+[build]
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/*"
+  to = "/index-v10.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
